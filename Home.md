@@ -4,4 +4,4 @@ This wiki includes useful information which is not relevant to all users or may 
 
 Take a look at e.g. the **[Troubleshooting](https://github.com/elisa-tech/meta-elisa/wiki/Troubleshooting)** section. 
 
-If you miss something there, create an issue to place your question.
+If you miss something there, create an issue to place your question or request.
