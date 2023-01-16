@@ -22,4 +22,4 @@ You can see that the sstate will work anyway, if you find something similar to t
 
 Sstate itself can be enabled by mofification of the local.conf in your build/conf directory of the yocto build. For ELISA server simply add:
 
->  SSTATE_MIRRORS += "file://.* https://elisa-builder-00.iol.unh.edu/sstate/needlefish/PATH"
+`SSTATE_MIRRORS += "file://.* https://elisa-builder-00.iol.unh.edu/sstate/needlefish/PATH"`
