@@ -10,3 +10,16 @@ If you see the following warning, it can be safely ignored:
 
 meta-elisa/meta-elisa only has the conf file and does not have any bb file which results in the warning.
 
+# I receive a warning, when enabling sstate cache 
+
+If you see the following warning, it can be safely ignored:
+> WARNING: You are using a local hash equivalence server but have configured an sstate mirror. This will likely mean no sstate will match from the mirror. You may wish to disable the hash equivalence use (BB_HASHSERVE), or use a hash equivalence server alongside the sstate mirror.
+
+You can see that the sstate will work anyway, if you find something similar to this message:
+
+> Sstate summary: Wanted 2941 Local 0 Mirrors 2922 Missed 19 Current 0 (99% match, 0% complete)
+> 
+
+Sstate itself can be enabled by mofification of the local.conf in your build/conf directory of the yocto build. For ELISA server simply add:
+
+>  SSTATE_MIRRORS += "file://.* https://elisa-builder-00.iol.unh.edu/sstate/needlefish/PATH"
