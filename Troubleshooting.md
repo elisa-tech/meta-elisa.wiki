@@ -23,3 +23,11 @@ You can see that the sstate will work anyway, if you find something similar to t
 Sstate itself can be enabled by mofification of the local.conf in your build/conf directory of the yocto build. For ELISA server simply add:
 
 `SSTATE_MIRRORS += "file://.* https://elisa-builder-00.iol.unh.edu/sstate/needlefish/PATH"`
+
+# I do not want to run docker as root user. What can I do?
+
+There is a short comprehensive user guide for post-installation steps, which comes as part of docker documentation.
+
+You can follow the instructions at: [Manage Docker as a non-root user](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user)
+
+
