@@ -30,4 +30,6 @@ There is a short comprehensive user guide for post-installation steps, which com
 
 You can follow the instructions at: [Manage Docker as a non-root user](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user)
 
+# When running the demo on my PC mouse and keyboard are tight to the qemu image window
 
+When running the qemu demo, my mouse and keyboard are bound to the qemu window. In order to release the keyboard and mouse from the demo again, since qemu 1.5, you have to type CTRL + ALT + G. Depending on your distro and qemu version you will also find this hint at the top of the open qemu demo window directly.
