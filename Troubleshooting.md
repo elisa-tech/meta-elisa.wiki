@@ -20,7 +20,7 @@ You can see that the sstate will work anyway, if you find something similar to t
 > Sstate summary: Wanted 2941 Local 0 Mirrors 2922 Missed 19 Current 0 (99% match, 0% complete)
 > 
 
-Sstate itself can be enabled by mofification of the local.conf in your build/conf directory of the yocto build. For ELISA server simply add:
+The sstate itself can be enabled by mofification of the local.conf in your build/conf directory of the yocto build. For ELISA server simply add:
 
 `SSTATE_MIRRORS += "file://.* https://elisa-builder-00.iol.unh.edu/sstate/needlefish/PATH"`
 
